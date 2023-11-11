@@ -6,5 +6,9 @@ DB: postgresql
 ※最初にposgreを起動する必要あり
 #sudo service postgresql start
 
-画面イメージ
-![image](https://github.com/kobadai0/taskleaf/assets/79391960/c3625f58-04a1-41cf-a99d-fed4ab6cbb10)
+rails cでコンソールを開いてUserを新規追加できる
+
+ユーザ一覧：User.all
+
+メールアドレス：hoge@example.com
+pass：hogehoge
